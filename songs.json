@@ -74,8 +74,8 @@
       "links": {
         "yandex_music": "https://music.yandex.ru/album/44507486",
         "vk_music": "https://vk.ru/audio-2001803177_155803177",
-        "youtube": "",
-        "vk_video": ""
+        "youtube": "https://youtu.be/ahSSGdF_8xc",
+        "vk_video": "https://vkvideo.ru/video-232206157_456239108"
       }
     },
     {
@@ -87,6 +87,19 @@
       "links": {
         "yandex_music": "https://music.yandex.ru/album/44793805",
         "vk_music": "https://vk.ru/audio-2001465665_156465665",
+        "youtube": "",
+        "vk_video": ""
+      }
+    },
+    {
+      "id": "vojti_v_tornado",
+      "title": "Войти в торнадо",
+      "artist_name": "Вышний",
+      "artist_image": "artist.jpg",
+      "cover": "",
+      "links": {
+        "yandex_music": "https://music.yandex.ru/album/44989307",
+        "vk_music": "https://vk.ru/audio-2001903802_156903802",
         "youtube": "",
         "vk_video": ""
       }
